@@ -1,0 +1,12 @@
+{
+  "name": "Nocturne AI",
+  "short_name": "Nocturne",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#100d1c",
+  "theme_color": "#100d1c",
+  "description": "Không gian trò chuyện AI cá nhân",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}
+  ]
+}

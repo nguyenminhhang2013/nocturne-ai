@@ -1,0 +1,14 @@
+NOCTURNE AI v1.1
+- Đổi hồ sơ phong cách ngay trong khung chat: Literary, Roleplay, Storyteller, Casual.
+- Bảng điểm danh: +10 điểm/ngày, theo dõi chuỗi ngày liên tiếp.
+- Ký ức dài hạn theo từng nhân vật: tóm tắt + danh sách sự kiện.
+- Dữ liệu lưu trong trình duyệt trên thiết bị.
+
+LƯU Ý: Các lựa chọn model hiện là hồ sơ phong cách giao diện, CHƯA phải model AI thật.
+Muốn kết nối nhiều model thật cần API và backend/proxy bảo vệ API key. Không đặt API key
+trực tiếp trong app.js. Hạn mức miễn phí tùy nhà cung cấp và có thể thay đổi.
+
+Cài Android: tải toàn bộ file lên hosting HTTPS (ví dụ GitHub Pages), mở URL bằng Chrome,
+chọn menu ⋮ > Install app / Add to Home screen.
+Xóa dữ liệu trình duyệt có thể làm mất nhân vật, hội thoại, điểm và ký ức.
+Bản này dành cho trò chuyện, sáng tác và nhập vai phù hợp độ tuổi.
