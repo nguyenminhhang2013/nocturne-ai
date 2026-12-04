@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d1c">
+  <meta name="description" content="Không gian trò chuyện AI cá nhân của bạn">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Nocturne AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">N</div>
+      <div><div class="brand">NOCTURNE</div><div class="subbrand">YOUR PRIVATE STORY SPACE</div></div>
+      <button class="icon-btn" id="settingsBtn" aria-label="Cài đặt">⚙</button>
+    </header>
+
+    <main>
+      <section id="homeView">
+        <div class="welcome">
+          <p class="eyebrow">A QUIET PLACE FOR STORIES</p>
+          <h1>Đêm nay,<br><span>ta viết gì?</span></h1>
+          <p class="muted">Chọn một nhân vật để bắt đầu cuộc trò chuyện.</p>
+        </div>
+        <div class="section-heading"><h2>Nhân vật của bạn</h2><button class="text-btn" id="addCharacterBtn">＋ Tạo mới</button></div>
+        <div id="characterList" class="character-list"></div>
+        <div class="note"><span>✦</span><p>Bản đầu tiên đang chạy ở chế độ xem thử. Tin nhắn được lưu trên thiết bị này.</p></div>
+      </section>
+
+      <section id="chatView" class="hidden">
+        <div class="chat-head">
+          <button class="back-btn" id="backBtn">←</button>
+          <div class="avatar small" id="chatAvatar">S</div>
+          <div class="chat-title"><strong id="chatName">Nhân vật</strong><span id="chatDesc">Đang ở trong thế giới của bạn</span></div>
+          <button class="icon-btn" id="memoryBtn" title="Ghi chú nhân vật">▤</button>
+        </div>
+        <div id="messages" class="messages"></div>
+        <div class="composer">
+          <textarea id="messageInput" rows="1" placeholder="Viết điều gì đó..."></textarea>
+          <button id="sendBtn" class="send-btn" aria-label="Gửi">➤</button>
+        </div>
+        <p class="tiny-hint">Bản thử nghiệm • Phản hồi hiện tại là mô phỏng, chưa kết nối AI.</p>
+      </section>
+    </main>
+    <nav class="bottom-nav"><span class="active">✧　Thư viện</span><span>◷　Ký ức</span><span>☾　Của tôi</span></nav>
+  </div>
+
+  <dialog id="characterDialog">
+    <form method="dialog" id="characterForm">
+      <div class="dialog-top"><h2>Tạo nhân vật</h2><button class="icon-btn" value="cancel">✕</button></div>
+      <label>Tên nhân vật<input id="charName" maxlength="32" placeholder="Ví dụ: Sae" required></label>
+      <label>Mô tả ngắn<input id="charDesc" maxlength="70" placeholder="Lạnh lùng, ít nói, tinh tế..."></label>
+      <label>Tính cách và cách nói chuyện<textarea id="charPersonality" rows="4" placeholder="Mô tả tính cách, cách xưng hô, bối cảnh..."></textarea></label>
+      <label>Lời chào đầu tiên<textarea id="charGreeting" rows="3" placeholder="Một câu mở đầu cho cuộc trò chuyện..."></textarea></label>
+      <button class="primary-btn" id="saveCharacterBtn" value="default">Lưu nhân vật</button>
+    </form>
+  </dialog>
+
+  <dialog id="memoryDialog">
+    <form method="dialog">
+      <div class="dialog-top"><h2>Ghi chú nhân vật</h2><button class="icon-btn" value="cancel">✕</button></div>
+      <p class="muted">Ghi lại những điều quan trọng để bạn tham khảo trong các lần trò chuyện.</p>
+      <textarea id="memoryText" rows="7" placeholder="Ví dụ: Bối cảnh, mối quan hệ, sự kiện đã xảy ra..."></textarea>
+      <button class="primary-btn" id="saveMemoryBtn" value="default">Lưu ghi chú</button>
+    </form>
+  </dialog>
+
+  <dialog id="settingsDialog">
+    <form method="dialog">
+      <div class="dialog-top"><h2>Cài đặt</h2><button class="icon-btn" value="cancel">✕</button></div>
+      <p class="muted">Nocturne AI • Phiên bản 1.0</p>
+      <p class="setting-copy">Dữ liệu nhân vật và hội thoại được lưu trong bộ nhớ trình duyệt trên thiết bị này. Xóa dữ liệu trình duyệt có thể làm mất nội dung.</p>
+      <button class="danger-btn" id="clearDataBtn" value="default">Xóa toàn bộ dữ liệu</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
